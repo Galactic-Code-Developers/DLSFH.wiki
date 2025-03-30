@@ -8,7 +8,7 @@
 ## 🔥 Flare Risk Score
 
 **Score:** 0.73 / 1.00  
-![Flare Gauge](https://yourcdn.com/img/flare_score_small.png)
+![Flare Gauge](flare_score_gauge_20250330_213000.png)
 
 ---
 
