@@ -8,7 +8,9 @@
 ## 🔥 Flare Risk Score
 
 **Score:** 0.73 / 1.00  
-![Flare Gauge](flare_score_gauge_20250330_213000.png)
+<div align="center">
+<img src="https://github.com/Galactic-Code-Developers/DLSFH/blob/main/flare_score_gauge_20250330_190253.png"/>
+</div>
 
 ---
 
