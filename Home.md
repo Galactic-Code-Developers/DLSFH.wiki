@@ -1,4 +1,4 @@
-# 🧠 DLSFH Flare Risk Diagnostic Report
+# 🧠 Solar Flare Risk Diagnostic Report
 
 **Generated:** 2025-03-30 19:10 UTC  
 **Flare Note:** SGCV fully fragmented. ψ⋆ₛ showing no recovery.
